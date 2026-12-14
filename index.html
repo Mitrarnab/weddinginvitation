@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Tanmay &amp; Poulomi — Shubho Bibaho &amp; Preetibhoj</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Cinzel, Cormorant Garamond, Noto Serif Bengali, Hind Siliguri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sindoor: '#7A1014',
+                        crimson: '#9E1B1E',
+                        deepRed: '#4A070A',
+                        antiqueGold: '#d7a70b',
+                        lightGold: '#F3D98B',
+                        ivory: '#FFF8F0',
+                        warmCream: '#FDF2E4',
+                    },
+                    fontFamily: {
+                        display: ['Cinzel', 'serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                        bnSerif: ['Noto Serif Bengali', 'serif'],
+                        bnSans: ['Hind Siliguri', 'sans-serif'],
+                    },
+                },
+            },
+        };
+    </script>
+
+    <style>
+        :root {
+            --sindoor: #7A1014;
+            --crimson: #9E1B1E;
+            --deep-red: #4A070A;
+            --gold: #d7a70b;
+            --gold-light: #F3D98B;
+            --ivory: #FFF8F0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-tap-highlight-color: transparent;
+            scrollbar-color: var(--gold) var(--deep-red);
+            scrollbar-width: thin;
+        }
+
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--deep-red);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--gold-light), var(--gold));
+            border: 2px solid var(--deep-red);
+            border-radius: 999px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--gold-light);
+        }
+
+        body {
+            background-color: #2B0406;
+            background-image:
+                radial-gradient(circle at 20% 20%, rgba(158, 27, 30, 0.45) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.14) 0%, transparent 50%);
+            color: var(--ivory);
+            overflow-x: hidden;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        body.lang-bn {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+
+        body.lang-bn .bn-title {
+            font-family: 'Noto Serif Bengali', serif;
+        }
+
+        /* Responsive invitation shell */
+        .invite-shell {
+            position: relative;
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            min-height: 100vh;
+            background: linear-gradient(180deg, #5C0A0E 0%, #7A1014 32%, #59090C 68%, #3B0507 100%);
+            box-shadow: 0 0 60px rgba(0, 0, 0, 0.75);
+            overflow-x: hidden;
+        }
+
+        @media (min-width: 520px) {
+            .invite-shell {
+                margin-top: 24px;
+                margin-bottom: 24px;
+                border-radius: 28px;
+                border: 1.5px solid rgba(212, 175, 55, 0.45);
+            }
+        }
+
+        /* Subtle Alpana background pattern */
+        .alpana-bg {
+            background-image: radial-gradient(rgba(243, 217, 139, 0.08) 1px, transparent 1px);
+            background-size: 22px 22px;
+        }
+
+        /* Gold shimmer text */
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FCE7A2 0%, #D4AF37 45%, #FFF2C2 70%, #B88A1E 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Ornate Gold Arch Frame */
+        .gold-arch-outer {
+            position: relative;
+            border-radius: 210px 210px 20px 20px;
+            padding: 6px;
+            background: linear-gradient(160deg, #F3D98B 0%, #B8860B 45%, #F3D98B 75%, #8F6508 100%);
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55), 0 0 28px rgba(212, 175, 55, 0.25);
+        }
+
+        .gold-arch-inner {
+            position: relative;
+            border-radius: 204px 204px 16px 16px;
+            overflow: hidden;
+            border: 1px solid rgba(243, 217, 139, 0.55);
+            background-color: #3D0608;
+        }
+
+        /* Ken Burns slow zoom + soft blur on Hero Photo #1 */
+        @keyframes kenBurnsSlow {
+            0% {
+                transform: scale(1.04) translate3d(0, 0, 0);
+            }
+
+            50% {
+                transform: scale(1.18) translate3d(-1.5%, -1.5%, 0);
+            }
+
+            100% {
+                transform: scale(1.04) translate3d(0, 0, 0);
+            }
+        }
+
+        .hero-bg-zoom {
+            animation: kenBurnsSlow 24s ease-in-out infinite;
+            filter: blur(3.5px) saturate(1.1);
+        }
+
+        /* Opening Cover transition */
+        #opening-cover {
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        #opening-cover.cover-opened {
+            opacity: 0;
+            transform: scale(1.08);
+            pointer-events: none;
+        }
+
+        /* Gold wax seal pulse */
+        @keyframes sealPulse {
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(243, 217, 139, 0.55), 0 10px 25px rgba(0, 0, 0, 0.45);
+            }
+
+            50% {
+                box-shadow: 0 0 0 14px rgba(243, 217, 139, 0), 0 10px 30px rgba(0, 0, 0, 0.55);
+            }
+        }
+
+        .seal-btn {
+            animation: sealPulse 2.4s infinite;
+        }
+
+        /* Sound bars animation */
+        @keyframes soundBar {
+
+            0%,
+            100% {
+                height: 4px;
+            }
+
+            50% {
+                height: 15px;
+            }
+        }
+
+        .sound-bar {
+            width: 2.5px;
+            background: #F3D98B;
+            border-radius: 99px;
+            height: 5px;
+            transition: height 0.2s ease;
+        }
+
+        .playing .sound-bar:nth-child(1) {
+            animation: soundBar 0.7s ease-in-out infinite;
+        }
+
+        .playing .sound-bar:nth-child(2) {
+            animation: soundBar 0.55s ease-in-out 0.15s infinite;
+        }
+
+        .playing .sound-bar:nth-child(3) {
+            animation: soundBar 0.8s ease-in-out 0.3s infinite;
+        }
+
+        /* Scroll reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.85s ease, transform 0.85s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Floating ambient gold dust / petals */
+        @keyframes floatDown {
+            0% {
+                transform: translateY(-10vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+
+            15% {
+                opacity: 0.75;
+            }
+
+            85% {
+                opacity: 0.6;
+            }
+
+            100% {
+                transform: translateY(105vh) translateX(28px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .ambient-particle {
+            position: fixed;
+            top: -20px;
+            pointer-events: none;
+            z-index: 15;
+            animation: floatDown linear infinite;
+        }
+
+        /* Blessing shower petals */
+        @keyframes blessingFall {
+            0% {
+                transform: translateY(-30px) translateX(0) rotate(0deg) scale(0.8);
+                opacity: 1;
+            }
+
+            100% {
+                transform: translateY(105vh) translateX(var(--drift, 40px)) rotate(540deg) scale(1.1);
+                opacity: 0;
+            }
+        }
+
+        .blessing-petal {
+            position: fixed;
+            top: -24px;
+            z-index: 60;
+            pointer-events: none;
+            animation: blessingFall cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        /* Ornate card styling */
+        .royal-card {
+            background: linear-gradient(165deg, rgba(122, 16, 20, 0.82) 0%, rgba(65, 6, 9, 0.92) 100%);
+            border: 1px solid rgba(212, 175, 55, 0.45);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35), inset 0 0 24px rgba(212, 175, 55, 0.08);
+        }
+
+        .ivory-card {
+            background: linear-gradient(180deg, #FFFBF5 0%, #FDF0DE 100%);
+            color: #4A070A;
+            border: 1.5px solid rgba(212, 175, 55, 0.65);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+        }
+
+        /* Hide YouTube player visually while keeping audio functional */
+        #yt-audio-wrapper {
+            position: fixed;
+            width: 1px;
+            height: 1px;
+            opacity: 0.001;
+            pointer-events: none;
+            bottom: 0;
+            left: 0;
+            overflow: hidden;
+            z-index: -1;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-antiqueGold/30 selection:text-ivory">
+
+    <!-- Hidden YouTube Audio Player Container -->
+    <div id="yt-audio-wrapper">
+        <div id="yt-player"></div>
+    </div>
+
+    <!-- Ambient Floating Gold & Petal Particles Container -->
+    <div id="ambient-particles" aria-hidden="true"></div>
+
+    <!-- =========================================================
+       OPENING ROYAL BENGALI INVITATION COVER
+       ========================================================= -->
+    <div id="opening-cover" class="fixed inset-0 z-50 flex items-center justify-center bg-[#3B0507] p-4">
+        <div
+            class="relative w-full max-w-[440px] rounded-3xl border-2 border-antiqueGold/60 bg-gradient-to-b from-[#6E0D11] via-[#7A1014] to-[#460609] p-7 text-center shadow-[0_25px_70px_rgba(0,0,0,0.85)] overflow-hidden">
+            <!-- Subtle Alpana corner motifs -->
+            <svg class="pointer-events-none absolute top-3 left-3 w-14 h-14 text-lightGold/30" viewBox="0 0 64 64"
+                fill="none">
+                <path d="M4 60V20C4 11.163 11.163 4 20 4H60" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="14" cy="14" r="4" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 22C18 22 22 18 22 14" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <svg class="pointer-events-none absolute top-3 right-3 w-14 h-14 text-lightGold/30 rotate-90"
+                viewBox="0 0 64 64" fill="none">
+                <path d="M4 60V20C4 11.163 11.163 4 20 4H60" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="14" cy="14" r="4" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 22C18 22 22 18 22 14" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <svg class="pointer-events-none absolute bottom-3 left-3 w-14 h-14 text-lightGold/30 -rotate-90"
+                viewBox="0 0 64 64" fill="none">
+                <path d="M4 60V20C4 11.163 11.163 4 20 4H60" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="14" cy="14" r="4" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 22C18 22 22 18 22 14" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+            <svg class="pointer-events-none absolute bottom-3 right-3 w-14 h-14 text-lightGold/30 rotate-180"
+                viewBox="0 0 64 64" fill="none">
+                <path d="M4 60V20C4 11.163 11.163 4 20 4H60" stroke="currentColor" stroke-width="1.5" />
+                <circle cx="14" cy="14" r="4" stroke="currentColor" stroke-width="1.2" />
+                <path d="M14 22C18 22 22 18 22 14" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+
+            <!-- Auspicious Lotus SVG -->
+            <div class="mx-auto mb-3 flex justify-center">
+                <svg class="w-16 h-12 text-lightGold" viewBox="0 0 120 70" fill="none">
+                    <path d="M60 10C52 24 52 40 60 52C68 40 68 24 60 10Z" fill="currentColor" fill-opacity="0.22"
+                        stroke="currentColor" stroke-width="1.5" />
+                    <path d="M60 52C44 46 36 32 34 18C46 22 54 34 60 52Z" fill="currentColor" fill-opacity="0.16"
+                        stroke="currentColor" stroke-width="1.4" />
+                    <path d="M60 52C76 46 84 32 86 18C74 22 66 34 60 52Z" fill="currentColor" fill-opacity="0.16"
+                        stroke="currentColor" stroke-width="1.4" />
+                    <path d="M60 52C38 54 22 46 14 34C28 32 46 38 60 52Z" fill="currentColor" fill-opacity="0.12"
+                        stroke="currentColor" stroke-width="1.3" />
+                    <path d="M60 52C82 54 98 46 106 34C92 32 74 38 60 52Z" fill="currentColor" fill-opacity="0.12"
+                        stroke="currentColor" stroke-width="1.3" />
+                    <path d="M34 58H86" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+                    <circle cx="60" cy="58" r="2.5" fill="currentColor" />
+                </svg>
+            </div>
+
+            <p class="font-bnSerif text-lightGold text-base tracking-wide mb-1">শ্রী শ্রী প্রজাপতয়ে নমঃ</p>
+            <p class="font-display text-lightGold/80 text-[11px] tracking-[0.22em] uppercase mb-5">Shree Shree
+                Prajapataye Namah</p>
+
+            <div class="my-4">
+                <p class="text-ivory/80 text-sm italic mb-1">Shubho Bibaho &amp; Preetibhoj</p>
+                <h1
+                    class="font-display text-3xl sm:text-4xl font-semibold gold-gradient-text tracking-wide leading-tight">
+                    Tanmay <span class="font-serif italic font-normal text-lightGold">&amp;</span> Poulomi
+                </h1>
+                <p class="font-bnSerif text-lightGold/90 text-lg mt-1">তন্ময় ও পৌলমী</p>
+            </div>
+
+            <p class="text-ivory/75 text-sm mt-3 mb-7">
+                26th &amp; 27th January, 2027 • Chanchai, West Bengal
+            </p>
+
+            <!-- Gold Seal Open Button -->
+            <button id="open-invite-btn" type="button"
+                class="seal-btn group relative mx-auto flex flex-col items-center justify-center rounded-full bg-gradient-to-br from-[#F9E5A0] via-[#D4AF37] to-[#A67C1B] px-8 py-4 text-[#4A070A] font-semibold shadow-xl transition-transform duration-300 active:scale-95 hover:scale-105 focus:outline-none">
+                <span class="font-display text-xs sm:text-sm tracking-[0.16em] uppercase font-bold">Tap to Open
+                    Invitation</span>
+                <span class="font-bnSans text-xs font-semibold mt-0.5 opacity-90">নিমন্ত্রণপত্র খুলুন</span>
+            </button>
+
+            <p class="text-lightGold/60 text-[11px] mt-5 tracking-wide">
+                ♪ Best experienced with sound on
+            </p>
+        </div>
+    </div>
+
+    <!-- =========================================================
+       FLOATING CONTROLS (LANGUAGE TOGGLE & MUSIC PLAYER)
+       ========================================================= -->
+    <!-- Top-Right Language Toggle Pill -->
+    <div class="fixed top-4 right-4 z-40">
+        <div
+            class="flex items-center rounded-full border border-antiqueGold/60 bg-[#4A070A]/90 p-1 shadow-lg backdrop-blur-md">
+            <button id="btn-lang-en" type="button"
+                class="rounded-full px-3 py-1 text-xs font-display font-semibold tracking-wider transition-all duration-200 bg-antiqueGold text-[#4A070A]">
+                EN
+            </button>
+            <button id="btn-lang-bn" type="button"
+                class="rounded-full px-3 py-1 text-xs font-bnSans font-semibold transition-all duration-200 text-lightGold hover:text-ivory">
+                বাংলা
+            </button>
+        </div>
+    </div>
+
+    <!-- Bottom-Right Floating Music Play/Pause Button -->
+    <button id="music-toggle-btn" type="button" aria-label="Toggle Background Music"
+        class="fixed bottom-5 right-4 z-40 flex items-center gap-2.5 rounded-full border border-antiqueGold/70 bg-[#4A070A]/90 px-4 py-2.5 text-lightGold shadow-[0_8px_24px_rgba(0,0,0,0.5)] backdrop-blur-md transition-all duration-200 active:scale-95 hover:border-lightGold">
+        <div id="sound-bars" class="flex items-end gap-[3px] h-4 w-4 justify-center">
+            <span class="sound-bar"></span>
+            <span class="sound-bar"></span>
+            <span class="sound-bar"></span>
+        </div>
+        <span id="music-label" class="text-xs font-display tracking-wider uppercase">Play</span>
+    </button>
+
+    <!-- Toast Notification (for Blessings / Calendar) -->
+    <div id="toast-box"
+        class="pointer-events-none fixed bottom-20 left-1/2 z-50 w-[90%] max-w-[380px] -translate-x-1/2 translate-y-4 rounded-2xl border border-antiqueGold/70 bg-[#4A070A]/95 px-5 py-3.5 text-center text-ivory opacity-0 shadow-2xl backdrop-blur-md transition-all duration-400">
+        <p id="toast-message" class="text-sm font-medium leading-snug"></p>
+    </div>
+
+    <!-- =========================================================
+       MAIN MOBILE-FIRST INVITATION SHELL
+       ========================================================= -->
+    <main class="invite-shell alpana-bg">
+
+        <!-- =======================================================
+         SECTION 1: HERO SECTION WITH THIN GOLD ARCH FRAME
+         ======================================================= -->
+        <section
+            class="relative px-5 pt-14 pb-10 text-center md:px-8 xl:px-12 lg:grid lg:grid-cols-2 lg:items-center lg:gap-x-10">
+            <!-- Top Decorative Bengali Swastik / Lotus Divider -->
+            <div class="flex items-center justify-center gap-3 mb-5 opacity-85 lg:col-span-2">
+                <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-lightGold"></span>
+                <svg class="w-6 h-6 text-lightGold" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" stroke="currentColor"
+                        stroke-width="1.3" fill="currentColor" fill-opacity="0.2" />
+                </svg>
+                <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-lightGold"></span>
+            </div>
+
+            <!-- Thin Ornate Gold Arch Frame -->
+            <div class="gold-arch-outer mx-auto max-w-[390px] mb-3 lg:w-full lg:justify-self-end lg:col-span-2">
+                <div
+                    class="gold-arch-inner relative min-h-[540px] flex flex-col items-center justify-center px-6 py-12">
+
+                    <!-- Photo #1: Soft, Blurred, Slowly Zooming Background -->
+                    <img src="hindu-wedding-knot-tied-man-woman-dress-young-couples-tie-knot-mass-wedding-109499907.webp"
+                        alt="Bengali Wedding Gatchhora Knot"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x900/5C0A0E/D4AF37?text=Shubho+Bibaho';"
+                        class="hero-bg-zoom absolute inset-0 h-full w-full object-cover object-center" />
+
+                    <!-- Warm Dark-Crimson Translucent Overlay for Crystal Clear Text -->
+                    <div class="absolute inset-0 bg-gradient-to-b from-[#4A070A]/80 via-[#6B0D11]/72 to-[#3A0507]/88">
+                    </div>
+
+                    <!-- Inner Thin Gold Arch Hairline -->
+                    <div
+                        class="pointer-events-none absolute inset-3 rounded-t-[192px] rounded-b-[12px] border border-lightGold/40">
+                    </div>
+
+                    <!-- Hero Text Content Inside the Arch -->
+                    <div class="relative z-10 flex flex-col items-center">
+                        <!-- Small Lotus Emblem -->
+                        <svg class="w-11 h-8 text-lightGold mb-2" viewBox="0 0 120 70" fill="none">
+                            <path d="M60 10C52 24 52 40 60 52C68 40 68 24 60 10Z" fill="currentColor"
+                                fill-opacity="0.25" stroke="currentColor" stroke-width="1.6" />
+                            <path d="M60 52C44 46 36 32 34 18C46 22 54 34 60 52Z" stroke="currentColor"
+                                stroke-width="1.5" />
+                            <path d="M60 52C76 46 84 32 86 18C74 22 66 34 60 52Z" stroke="currentColor"
+                                stroke-width="1.5" />
+                        </svg>
+
+                        <p data-i18n="mantra"
+                            class="bn-title text-lightGold text-xs sm:text-sm tracking-[0.18em] uppercase font-display mb-1.5">
+                            Shree Shree Prajapataye Namah
+                        </p>
+
+                        <p data-i18n="inviteSubtitle"
+                            class="text-ivory/90 text-sm sm:text-base italic tracking-wide mb-6">
+                            Wedding &amp; Reception Invitation
+                        </p>
+
+                        <!-- Groom -->
+                        <div class="mb-3">
+                            <h1 data-i18n="groomName"
+                                class="bn-title font-display text-3xl sm:text-4xl font-bold gold-gradient-text tracking-wide leading-tight">
+                                Tanmay Dutta
+                            </h1>
+                            <p data-i18n="groomParents" class="text-ivory/85 text-xs sm:text-sm mt-1 leading-relaxed">
+                                Son of Kartik Dutta &amp; Kajal Dutta
+                            </p>
+                        </div>
+
+                        <!-- Decorative Gold Ampersand / এবং -->
+                        <div class="my-2 flex items-center justify-center gap-3 w-full">
+                            <span class="h-[1px] w-12 bg-gradient-to-r from-transparent to-lightGold/80"></span>
+                            <span data-i18n="ampersand"
+                                class="bn-title font-serif italic text-2xl sm:text-3xl text-lightGold font-semibold">&amp;</span>
+                            <span class="h-[1px] w-12 bg-gradient-to-l from-transparent to-lightGold/80"></span>
+                        </div>
+
+                        <!-- Bride -->
+                        <div class="mt-2">
+                            <h2 data-i18n="brideName"
+                                class="bn-title font-display text-3xl sm:text-4xl font-bold gold-gradient-text tracking-wide leading-tight">
+                                Poulomi Pakhira
+                            </h2>
+                            <p data-i18n="brideParents" class="text-ivory/85 text-xs sm:text-sm mt-1 leading-relaxed">
+                                Daughter of Mahadeb Pakhira &amp; Kakkali Pakhira
+                            </p>
+                        </div>
+
+                        <!-- Date Pill Inside Arch -->
+                        <div
+                            class="mt-7 inline-flex items-center gap-2 rounded-full border border-lightGold/50 bg-[#3B0507]/65 px-4 py-1.5 backdrop-blur-sm">
+                            <span class="h-1.5 w-1.5 rounded-full bg-lightGold"></span>
+                            <span data-i18n="heroDateShort"
+                                class="text-xs font-display tracking-widest text-lightGold uppercase">
+                                26 &amp; 27 Jan 2027
+                            </span>
+                            <span class="h-1.5 w-1.5 rounded-full bg-lightGold"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live Countdown Timer to Reception (27 Jan 2027, 6:00 PM IST) -->
+            <div class="lg:col-span-2 mx-auto mt-8 reveal lg:mt-0 lg:w-full lg:max-w-[360px] lg:justify-self-start">
+                <p data-i18n="countdownTitle"
+                    class="text-xs font-display tracking-[0.2em] uppercase text-lightGold/90 mb-3">
+                    Counting Down to the Reception
+                </p>
+                <div class="grid grid-cols-4 gap-2.5 max-w-[360px] mx-auto">
+                    <div class="royal-card rounded-2xl py-3 px-1">
+                        <div id="cd-days" class="font-display text-2xl font-bold text-lightGold leading-none">00</div>
+                        <div data-i18n="days" class="text-[10px] uppercase tracking-wider text-ivory/75 mt-1.5">Days
+                        </div>
+                    </div>
+                    <div class="royal-card rounded-2xl py-3 px-1">
+                        <div id="cd-hours" class="font-display text-2xl font-bold text-lightGold leading-none">00</div>
+                        <div data-i18n="hours" class="text-[10px] uppercase tracking-wider text-ivory/75 mt-1.5">Hours
+                        </div>
+                    </div>
+                    <div class="royal-card rounded-2xl py-3 px-1">
+                        <div id="cd-mins" class="font-display text-2xl font-bold text-lightGold leading-none">00</div>
+                        <div data-i18n="minutes" class="text-[10px] uppercase tracking-wider text-ivory/75 mt-1.5">Mins
+                        </div>
+                    </div>
+                    <div class="royal-card rounded-2xl py-3 px-1">
+                        <div id="cd-secs" class="font-display text-2xl font-bold text-lightGold leading-none">00</div>
+                        <div data-i18n="seconds" class="text-[10px] uppercase tracking-wider text-ivory/75 mt-1.5">Secs
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+         SECTION 2: WEDDING & RECEPTION DETAILS
+         ======================================================= -->
+        <section class="px-5 py-6 reveal md:px-8 xl:px-12">
+            <div
+                class="ivory-card relative rounded-3xl p-6 sm:p-7 overflow-hidden md:grid md:grid-cols-2 md:gap-x-5 md:gap-y-4">
+                <!-- Subtle Alpana Corner Motifs -->
+                <svg class="pointer-events-none absolute top-2.5 left-2.5 w-10 h-10 text-sindoor/20" viewBox="0 0 48 48"
+                    fill="none">
+                    <path d="M4 44V16C4 9.373 9.373 4 16 4H44" stroke="currentColor" stroke-width="1.5" />
+                    <circle cx="13" cy="13" r="3.5" fill="currentColor" fill-opacity="0.35" />
+                </svg>
+                <svg class="pointer-events-none absolute bottom-2.5 right-2.5 w-10 h-10 text-sindoor/20 rotate-180"
+                    viewBox="0 0 48 48" fill="none">
+                    <path d="M4 44V16C4 9.373 9.373 4 16 4H44" stroke="currentColor" stroke-width="1.5" />
+                    <circle cx="13" cy="13" r="3.5" fill="currentColor" fill-opacity="0.35" />
+                </svg>
+
+                <div class="text-center mb-6 md:col-span-2">
+                    <span class="inline-block text-antiqueGold text-xs font-display tracking-[0.22em] uppercase mb-1"
+                        data-i18n="auspiciousDatesTag">
+                        Auspicious Celebrations
+                    </span>
+                    <h3 data-i18n="weddingReceptionHeading"
+                        class="bn-title font-display text-2xl font-bold text-sindoor">
+                        Wedding &amp; Reception
+                    </h3>
+                    <div
+                        class="mx-auto mt-2 h-[2px] w-16 bg-gradient-to-r from-transparent via-antiqueGold to-transparent">
+                    </div>
+                </div>
+
+                <!-- Wedding Date -->
+                <div class="mb-5 rounded-2xl border border-antiqueGold/40 bg-white/70 p-4 text-center md:mb-0">
+                    <p data-i18n="weddingLabel"
+                        class="bn-title text-xs font-display font-bold uppercase tracking-[0.16em] text-crimson mb-1">
+                        Wedding (Shubho Bibaho)
+                    </p>
+                    <p data-i18n="weddingDate" class="text-lg font-semibold text-[#4A070A]">
+                        Tuesday, 26th January, 2027
+                    </p>
+                </div>
+
+                <!-- Reception Date & Time -->
+                <div
+                    class="mb-5 rounded-2xl border border-antiqueGold/55 bg-gradient-to-b from-[#FFF7E8] to-[#FCEFD7] p-4 text-center shadow-sm md:mb-0">
+                    <p data-i18n="receptionLabel"
+                        class="bn-title text-xs font-display font-bold uppercase tracking-[0.16em] text-crimson mb-1">
+                        Reception (Preetibhoj)
+                    </p>
+                    <p data-i18n="receptionDate" class="text-lg font-bold text-[#4A070A]">
+                        Wednesday, 27th January, 2027
+                    </p>
+                    <p data-i18n="receptionTime" class="text-sm font-medium text-sindoor mt-0.5">
+                        6:00 PM onwards
+                    </p>
+                </div>
+
+                <!-- Venue -->
+                <div class="mb-6 text-center px-2 md:mb-0">
+                    <div
+                        class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-sindoor/10 text-sindoor mb-2">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 21s-7-5.686-7-11a7 7 0 1114 0c0 5.314-7 11-7 11z" />
+                            <circle cx="12" cy="10" r="2.5" />
+                        </svg>
+                    </div>
+                    <p data-i18n="venueLabel"
+                        class="text-xs font-display font-bold uppercase tracking-[0.16em] text-crimson mb-1">
+                        Venue
+                    </p>
+                    <p data-i18n="venueAddress" class="text-base font-semibold text-[#4A070A] leading-snug">
+                        Own House, Chanchai, West Bengal, 713151
+                    </p>
+                </div>
+
+                <!-- Action Buttons: Google Maps & Save the Date -->
+                <div class="flex flex-col gap-3 md:grid md:grid-cols-2 md:items-center">
+                    <a href="https://maps.app.goo.gl/PkauqsW6Q6P9FoGx7" target="_blank" rel="noopener noreferrer"
+                        class="flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-[#D4AF37] via-[#E8C766] to-[#C89B2B] px-5 py-3.5 text-sm font-bold text-[#4A070A] shadow-md transition-transform active:scale-95 hover:brightness-105">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                        </svg>
+                        <span data-i18n="openMaps">Open in Google Maps</span>
+                    </a>
+
+                    <button id="save-date-btn" type="button"
+                        class="flex items-center justify-center gap-2 rounded-2xl border border-sindoor/35 bg-white/80 px-5 py-3 text-sm font-semibold text-sindoor transition-colors hover:bg-sindoor hover:text-ivory active:scale-95">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                        <span data-i18n="saveTheDate">Save the Date (.ics)</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+         SECTION 3: FUNCTIONS & DRESS CODE
+         ======================================================= -->
+        <section class="px-5 py-6 reveal md:px-8 xl:px-12">
+            <div class="text-center mb-5">
+                <p data-i18n="ritualsTag"
+                    class="text-xs font-display tracking-[0.22em] uppercase text-lightGold/80 mb-1">
+                    Sacred Rituals
+                </p>
+                <h3 data-i18n="functionsHeading" class="bn-title font-display text-2xl font-bold gold-gradient-text">
+                    Functions &amp; Dress Code
+                </h3>
+            </div>
+
+            <div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+                <!-- Card 1: Haldi (Gaye Holud) -->
+                <div
+                    class="relative overflow-hidden rounded-3xl border border-[#F2C94C]/55 bg-gradient-to-br from-[#6B4405]/90 via-[#8C5A08]/85 to-[#4D2E03]/95 p-5 shadow-xl">
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#F2C94C]/20 border border-[#F2C94C]/50 text-[#FDE047]">
+                            <!-- Marigold / Haldi Bowl SVG -->
+                            <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                                <circle cx="16" cy="12" r="4" fill="currentColor" fill-opacity="0.3"
+                                    stroke="currentColor" stroke-width="1.5" />
+                                <path
+                                    d="M16 4V6M16 18V20M8 12H10M22 12H24M10.3 6.3L11.7 7.7M20.3 16.3L21.7 17.7M21.7 6.3L20.3 7.7M11.7 16.3L10.3 17.7"
+                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                <path d="M7 22C7 25.3137 11.0294 28 16 28C20.9706 28 25 25.3137 25 22H7Z"
+                                    fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h4 data-i18n="haldiTitle" class="bn-title font-display text-xl font-bold text-[#FDE68A]">
+                                Haldi
+                            </h4>
+                            <p data-i18n="haldiDesc" class="text-sm text-ivory/85 mt-1 leading-relaxed">
+                                A joyful morning of turmeric blessings, laughter, and marigold showers.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div
+                        class="w-full mt-3 inline-flex items-center gap-2 rounded-full bg-[#FDE047]/20 border border-[#FDE047]/45 px-3.5 py-1">
+                        <span class="h-2.5 w-2.5 rounded-full bg-[#FACC15]"></span>
+                        <span data-i18n="haldiDress" class="text-xs font-semibold text-[#FEF08A] tracking-wide">
+                            Dress Code: Wear Yellow
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Baraat & Pheras -->
+                <div
+                    class="relative overflow-hidden rounded-3xl border border-antiqueGold/60 bg-gradient-to-br from-[#7A1014]/95 via-[#9E1B1E]/85 to-[#4A070A]/95 p-5 shadow-xl">
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-antiqueGold/20 border border-antiqueGold/55 text-lightGold">
+                            <!-- Sacred Fire / Diya Wedding Motif SVG -->
+                            <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                                <path
+                                    d="M16 5C16 5 11.5 10.5 11.5 14C11.5 16.4853 13.5147 18.5 16 18.5C18.4853 18.5 20.5 16.4853 20.5 14C20.5 10.5 16 5 16 5Z"
+                                    fill="currentColor" fill-opacity="0.3" stroke="currentColor" stroke-width="1.5" />
+                                <path d="M6 21C6 24.866 10.4772 28 16 28C21.5228 28 26 24.866 26 21H6Z"
+                                    fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5" />
+                                <path d="M16 12V15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h4 data-i18n="baraatTitle" class="bn-title font-display text-xl font-bold text-lightGold">
+                                Baraat &amp; Pheras
+                            </h4>
+                            <p data-i18n="baraatDesc" class="text-sm text-ivory/85 mt-1 leading-relaxed">
+                                The grand arrival of the groom followed by Shubho Drishti, Saat Paak, and sacred vows.
+                            </p>
+
+                        </div>
+                    </div>
+                    <div
+                        class="mt-3 inline-flex items-center gap-2 rounded-full bg-antiqueGold/20 border border-lightGold/45 px-3.5 py-1 w-full">
+                        <span class="h-2.5 w-2.5 rounded-full bg-[#DC2626] ring-1 ring-lightGold"></span>
+                        <span data-i18n="baraatDress" class="text-xs font-semibold text-lightGold tracking-wide">
+                            Dress Code: Festive — Red &amp; Gold
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Reception -->
+                <div
+                    class="lg:col-span-2 xl:col-span-1 relative overflow-hidden rounded-3xl border border-[#D7B56D]/60 bg-gradient-to-br from-[#5B1237]/95 via-[#7C1D4B]/85 to-[#35102A]/95 p-5 shadow-xl">
+                    <div class="flex items-start gap-4">
+                        <div
+                            class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#D7B56D]/20 border border-[#D7B56D]/55 text-[#F7DEA0]">
+                            <!-- Celebration / Reception Motif SVG -->
+                            <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 5L18.1 11.9L25 14L18.1 16.1L16 23L13.9 16.1L7 14L13.9 11.9L16 5Z"
+                                    fill="currentColor" fill-opacity="0.25" stroke="currentColor" stroke-width="1.5"
+                                    stroke-linejoin="round" />
+                                <path d="M24.5 5V10M22 7.5H27M7.5 22V26M5.5 24H9.5" stroke="currentColor"
+                                    stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="flex-1">
+                            <h4 data-i18n="receptionTitle"
+                                class="bn-title font-display text-xl font-bold text-[#F7DEA0]">
+                                Reception
+                            </h4>
+                            <p data-i18n="receptionDesc" class="text-sm text-ivory/85 mt-1 leading-relaxed">
+                                An evening of joy and celebration. Bless the newlyweds with your love and wishes!
+                            </p>
+
+                        </div>
+                    </div>
+                    <div
+                        class="mt-3 inline-flex items-center gap-2 rounded-full bg-[#D7B56D]/20 border border-[#F7DEA0]/45 px-3.5 py-1 w-full">
+                        <span class="h-2.5 w-2.5 rounded-full bg-[#EABF67] ring-1 ring-[#F7DEA0]"></span>
+                        <span data-i18n="receptionDress" class="text-xs font-semibold text-[#F7DEA0] tracking-wide">
+                            Dress Code: Festive or Party Wear
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =======================================================
+         SECTION 4: CLOSING & BLESSINGS
+         ======================================================= -->
+        <section class="px-5 pt-6 pb-16 text-center reveal md:px-8 xl:px-12">
+            <div class="royal-card rounded-3xl px-6 py-8">
+                <p data-i18n="blessingPrompt" class="text-ivory/85 text-sm sm:text-base leading-relaxed mb-5">
+                    Your presence and warm blessings will make our celebration truly complete.
+                </p>
+
+                <!-- Interactive Send Blessings Button -->
+                <button id="send-blessings-btn" type="button"
+                    class="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#F3D98B] via-[#D4AF37] to-[#F3D98B] px-7 py-3.5 text-sm font-bold text-[#4A070A] shadow-[0_8px_24px_rgba(212,175,55,0.35)] transition-transform active:scale-95 hover:scale-105">
+                    <span class="text-base">🌼</span>
+                    <span data-i18n="sendBlessingsBtn"
+                        class="font-display tracking-wider uppercase text-xs sm:text-sm">Send Blessings</span>
+                    <span class="text-base">✨</span>
+                </button>
+
+                <!-- Decorative Divider -->
+                <div class="my-7 flex items-center justify-center gap-3">
+                    <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-lightGold/70"></span>
+                    <svg class="w-5 h-5 text-lightGold" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+                    </svg>
+                    <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-lightGold/70"></span>
+                </div>
+
+                <!-- Closing Line -->
+                <p data-i18n="closingLine"
+                    class="bn-title font-serif italic text-2xl sm:text-3xl font-semibold gold-gradient-text tracking-wide">
+                    With love, the Dutta families
+                </p>
+            </div>
+        </section>
+
+        <footer class="border-t border-antiqueGold/30 px-5 py-5 text-center">
+            <p class="text-sm text-lightGold/75">
+                Created by
+                <a href="https://github.com/Mitrarnab" target="_blank" rel="noopener noreferrer"
+                    class="font-semibold text-lightGold underline decoration-antiqueGold/60 underline-offset-4 transition-colors hover:text-ivory">
+                    Arnab Mitra
+                </a>
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- =========================================================
+       JAVASCRIPT: BILINGUAL ENGINE, YOUTUBE AUDIO,
+       COUNTDOWN, ICS DOWNLOAD & BLESSING PETAL SHOWER
+       ========================================================= -->
+    <script>
+        /* ---------------------------------------------------------
+           1. BILINGUAL TRANSLATION DICTIONARY (EN & BN)
+           --------------------------------------------------------- */
+        const translations = {
+            en: {
+                mantra: 'Shree Shree Prajapataye Namah',
+                inviteSubtitle: 'Wedding & Reception Invitation',
+                groomName: 'Tanmay Dutta',
+                groomParents: 'Son of Kartik Dutta & Kajal Dutta',
+                ampersand: '&',
+                brideName: 'Poulomi Pakhira',
+                brideParents: 'Daughter of Mahadeb Pakhira & Kakkali Pakhira',
+                heroDateShort: '26 & 27 Jan 2027',
+                countdownTitle: 'Counting Down to the Reception',
+                days: 'Days',
+                hours: 'Hours',
+                minutes: 'Mins',
+                seconds: 'Secs',
+                auspiciousDatesTag: 'Auspicious Celebrations',
+                weddingReceptionHeading: 'Wedding & Reception',
+                weddingLabel: 'Wedding (Shubho Bibaho)',
+                weddingDate: 'Tuesday, 26th January, 2027',
+                receptionLabel: 'Reception (Preetibhoj)',
+                receptionDate: 'Wednesday, 27th January, 2027',
+                receptionTime: '6:00 PM onwards',
+                venueLabel: 'Venue',
+                venueAddress: 'Own House, Chanchai, West Bengal, 713151',
+                openMaps: 'Open in Google Maps',
+                saveTheDate: 'Save the Date (.ics)',
+                ritualsTag: 'Sacred Rituals',
+                functionsHeading: 'Functions & Dress Code',
+                haldiTitle: 'Haldi',
+                haldiDesc: 'A joyful morning of turmeric blessings, laughter, and marigold showers.',
+                haldiDress: 'Dress Code: Wear Yellow',
+                baraatTitle: 'Baraat & Pheras',
+                baraatDesc: 'The grand arrival of the groom followed by Shubho Drishti, Saat Paak, and sacred vows.',
+                baraatDress: 'Dress Code: Festive Ethnic Look',
+                receptionTitle: 'Reception',
+                receptionDesc: 'An evening of joy and celebration. Bless the newlyweds with your love and wishes!',
+                receptionDress: 'Dress Code: Festive or Party Wear',
+                blessingPrompt: 'Your presence and warm blessings will make our celebration truly complete.',
+                sendBlessingsBtn: 'Send Blessings',
+                closingLine: 'With love, the Dutta families',
+                blessingToast: 'Thank you for showering Tanmay & Poulomi with your love and blessings! 🌼✨',
+                calendarToast: 'Reception event saved to your calendar! 📅',
+                playLabel: 'Play',
+                pauseLabel: 'Pause',
+            },
+            bn: {
+                mantra: 'শ্রী শ্রী প্রজাপতয়ে নমঃ',
+                inviteSubtitle: 'শুভ বিবাহ ও প্রীতিভোজের নিমন্ত্রণ',
+                groomName: 'তন্ময় দত্ত',
+                groomParents: 'পিতা: কার্ত্তিক দত্ত ও মাতা: কাজল দত্ত',
+                ampersand: 'এবং',
+                brideName: 'পৌলমী পাখীরা',
+                brideParents: 'পিতা: মহাদেব পাখীরা ও মাতা: কাকলি পাখীরা',
+                heroDateShort: '২৬ ও ২৭শে জানুয়ারি, ২০২৭',
+                countdownTitle: 'প্রীতিভোজের আর বাকি',
+                days: 'দিন',
+                hours: 'ঘণ্টা',
+                minutes: 'মিনিট',
+                seconds: 'সেকেন্ড',
+                auspiciousDatesTag: 'শুভ অনুষ্ঠানসূচি',
+                weddingReceptionHeading: 'শুভ বিবাহ ও প্রীতিভোজ',
+                weddingLabel: 'শুভ বিবাহ',
+                weddingDate: 'মঙ্গলবার, ২৬শে জানুয়ারি, ২০২৭',
+                receptionLabel: 'প্রীতিভোজ / বৌভাত',
+                receptionDate: 'বুধবার, ২৭শে জানুয়ারি, ২০২৭',
+                receptionTime: 'সন্ধ্যা ৬টা থেকে',
+                venueLabel: 'স্থান',
+                venueAddress: 'নিজ বাসভবন, চাঁচাই, পশ্চিমবঙ্গ - ৭১৩১৫১',
+                openMaps: 'গুগল ম্যাপে দেখুন',
+                saveTheDate: 'ক্যালেন্ডারে সেভ করুন (.ics)',
+                ritualsTag: 'মাঙ্গলিক অনুষ্ঠান',
+                functionsHeading: 'অনুষ্ঠান ও পোশাক',
+                haldiTitle: 'গায়ে হলুদ',
+                haldiDesc: 'হলুদের ছোঁয়া, আনন্দ-উৎসব আর গাঁদা ফুলের সুবাসে ভরা শুভ সকাল।',
+                haldiDress: 'পোশাক: হলুদ রঙের পোশাক',
+                baraatTitle: 'বরযাত্রী ও সাতপাক',
+                baraatDesc: 'বরযাত্রীর আগমন, শুভদৃষ্টি, সাতপাক ও পবিত্র মন্ত্রোচ্চারণে শুভ পরিণয়।',
+                baraatDress: 'পোশাক: উৎসবমুখর ঐতিহ্যবাহী সাজ',
+                receptionTitle: 'প্রীতিভোজ',
+                receptionDesc: 'আনন্দ ও উদযাপনের এক সন্ধ্যা। নবদম্পতিকে আপনাদের ভালোবাসা ও আশীর্বাদে ভরিয়ে দিন!',
+                receptionDress: 'পোশাক: উৎসবমুখর বা পার্টি পোশাক',
+                blessingPrompt: 'আপনার সপরিবারে উপস্থিতি ও আশীর্বাদ আমাদের এই আনন্দোৎসবকে পরিপূর্ণ করে তুলবে।',
+                sendBlessingsBtn: 'আশীর্বাদ জানান',
+                closingLine: 'বিনীত, দত্ত পরিবারবর্গ',
+                blessingToast: 'তন্ময় ও পৌলমীকে আপনার আন্তরিক আশীর্বাদ ও ভালোবাসা জানানোর জন্য অসংখ্য ধন্যবাদ! 🌼✨',
+                calendarToast: 'প্রীতিভোজের তারিখটি ক্যালেন্ডারে সেভ হয়েছে! 📅',
+                playLabel: 'চালু করুন',
+                pauseLabel: 'বিরতি',
+            },
+        };
+
+        let currentLang = 'en';
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.body.classList.toggle('lang-bn', lang === 'bn');
+            document.documentElement.lang = lang === 'bn' ? 'bn' : 'en';
+
+            // Update all translatable elements
+            document.querySelectorAll('[data-i18n]').forEach((el) => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+
+            // Update toggle pill styles
+            const enBtn = document.getElementById('btn-lang-en');
+            const bnBtn = document.getElementById('btn-lang-bn');
+            if (lang === 'en') {
+                enBtn.className = 'rounded-full px-3 py-1 text-xs font-display font-semibold tracking-wider transition-all duration-200 bg-antiqueGold text-[#4A070A]';
+                bnBtn.className = 'rounded-full px-3 py-1 text-xs font-bnSans font-semibold transition-all duration-200 text-lightGold hover:text-ivory';
+            } else {
+                bnBtn.className = 'rounded-full px-3 py-1 text-xs font-bnSans font-semibold transition-all duration-200 bg-antiqueGold text-[#4A070A]';
+                enBtn.className = 'rounded-full px-3 py-1 text-xs font-display font-semibold tracking-wider transition-all duration-200 text-lightGold hover:text-ivory';
+            }
+
+            updateMusicUI(isMusicPlaying);
+        }
+
+        document.getElementById('btn-lang-en').addEventListener('click', () => setLanguage('en'));
+        document.getElementById('btn-lang-bn').addEventListener('click', () => setLanguage('bn'));
+
+        /* ---------------------------------------------------------
+           2. YOUTUBE IFRAME API BACKGROUND MUSIC (WITH FADE-IN)
+           --------------------------------------------------------- */
+        let ytPlayer = null;
+        let isPlayerReady = false;
+        let pendingPlayOnReady = false;
+        let isMusicPlaying = false;
+        let fadeInterval = null;
+
+        // Load YouTube IFrame API asynchronously
+        const ytTag = document.createElement('script');
+        ytTag.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(ytTag);
+
+        window.onYouTubeIframeAPIReady = function () {
+            try {
+                ytPlayer = new YT.Player('yt-player', {
+                    height: '1',
+                    width: '1',
+                    videoId: 'tb8gf_5Sugw',
+                    playerVars: {
+                        autoplay: 0,
+                        controls: 0,
+                        disablekb: 1,
+                        fs: 0,
+                        loop: 1,
+                        playlist: 'tb8gf_5Sugw',
+                        playsinline: 1,
+                        rel: 0,
+                        modestbranding: 1,
+                    },
+                    events: {
+                        onReady: onPlayerReady,
+                        onStateChange: onPlayerStateChange,
+                    },
+                });
+            } catch (err) {
+                console.warn('YouTube Player initialization warning:', err);
+            }
+        };
+
+        function onPlayerReady() {
+            isPlayerReady = true;
+            if (pendingPlayOnReady) {
+                pendingPlayOnReady = false;
+                startMusicWithFadeIn();
+            }
+        }
+
+        function onPlayerStateChange(event) {
+            // Loop continuously if ended
+            if (event.data === YT.PlayerState.ENDED) {
+                ytPlayer.seekTo(0);
+                ytPlayer.playVideo();
+            } else if (event.data === YT.PlayerState.PLAYING) {
+                isMusicPlaying = true;
+                updateMusicUI(true);
+            } else if (event.data === YT.PlayerState.PAUSED) {
+                isMusicPlaying = false;
+                updateMusicUI(false);
+            }
+        }
+
+        function startMusicWithFadeIn() {
+            if (!isPlayerReady || !ytPlayer) {
+                pendingPlayOnReady = true;
+                return;
+            }
+            try {
+                if (fadeInterval) clearInterval(fadeInterval);
+                ytPlayer.setVolume(0);
+                ytPlayer.playVideo();
+                isMusicPlaying = true;
+                updateMusicUI(true);
+
+                // Smoothly ramp volume from 0 to 55 over 3 seconds (30 steps of 100ms)
+                let vol = 0;
+                const targetVol = 55;
+                const step = targetVol / 30;
+                fadeInterval = setInterval(() => {
+                    vol += step;
+                    if (vol >= targetVol) {
+                        ytPlayer.setVolume(targetVol);
+                        clearInterval(fadeInterval);
+                        fadeInterval = null;
+                    } else {
+                        ytPlayer.setVolume(Math.round(vol));
+                    }
+                }, 100);
+            } catch (err) {
+                console.warn('Audio playback warning:', err);
+            }
+        }
+
+        function toggleMusic() {
+            if (!isPlayerReady || !ytPlayer) {
+                pendingPlayOnReady = true;
+                return;
+            }
+            if (isMusicPlaying) {
+                if (fadeInterval) clearInterval(fadeInterval);
+                ytPlayer.pauseVideo();
+                isMusicPlaying = false;
+                updateMusicUI(false);
+            } else {
+                startMusicWithFadeIn();
+            }
+        }
+
+        function updateMusicUI(playing) {
+            const bars = document.getElementById('sound-bars');
+            const label = document.getElementById('music-label');
+            if (playing) {
+                bars.classList.add('playing');
+                label.textContent = translations[currentLang].pauseLabel;
+            } else {
+                bars.classList.remove('playing');
+                label.textContent = translations[currentLang].playLabel;
+            }
+        }
+
+        document.getElementById('music-toggle-btn').addEventListener('click', toggleMusic);
+
+        /* ---------------------------------------------------------
+           3. OPENING COVER INTERACTION
+           --------------------------------------------------------- */
+        const openingCover = document.getElementById('opening-cover');
+        const openInviteBtn = document.getElementById('open-invite-btn');
+
+        openInviteBtn.addEventListener('click', () => {
+            openingCover.classList.add('cover-opened');
+            startMusicWithFadeIn();
+            setTimeout(() => {
+                openingCover.style.display = 'none';
+            }, 950);
+        });
+
+        /* ---------------------------------------------------------
+           4. LIVE COUNTDOWN TIMER (27 JAN 2027, 6:00 PM IST)
+           --------------------------------------------------------- */
+        const targetDate = new Date('2027-01-27T18:00:00+05:30').getTime();
+
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = Math.max(0, targetDate - now);
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        /* ---------------------------------------------------------
+           5. SAVE THE DATE (.ICS CALENDAR DOWNLOAD)
+           --------------------------------------------------------- */
+        document.getElementById('save-date-btn').addEventListener('click', () => {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Tanmay & Poulomi//Bengali Wedding Reception//EN',
+                'BEGIN:VEVENT',
+                'DTSTART:20270127T123000Z',
+                'DTEND:20270127T173000Z',
+                'SUMMARY:Tanmay & Poulomi — Wedding Reception (Preetibhoj)',
+                'DESCRIPTION:Join us to celebrate the wedding reception of Tanmay Dutta & Poulomi Pakhira. With love, the Dutta families.',
+                'LOCATION:Own House, Chanchai, West Bengal, 713151 (https://maps.app.goo.gl/PkauqsW6Q6P9FoGx7)',
+                'END:VEVENT',
+                'END:VCALENDAR',
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Tanmay-Poulomi-Reception.ics';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+
+            showToast(translations[currentLang].calendarToast);
+        });
+
+        /* ---------------------------------------------------------
+           6. SEND BLESSINGS MARIGOLD PETAL SHOWER & TOAST
+           --------------------------------------------------------- */
+        let toastTimer = null;
+        function showToast(message) {
+            const box = document.getElementById('toast-box');
+            const msgEl = document.getElementById('toast-message');
+            msgEl.textContent = message;
+            box.classList.remove('opacity-0', 'translate-y-4');
+            box.classList.add('opacity-100', 'translate-y-0');
+
+            if (toastTimer) clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.remove('opacity-100', 'translate-y-0');
+                box.classList.add('opacity-0', 'translate-y-4');
+            }, 3600);
+        }
+
+        function triggerBlessingShower() {
+            const symbols = ['🌼', '🌺', '✨', '🌸', '💛'];
+            const count = 34;
+
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('span');
+                el.className = 'blessing-petal';
+                el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+                el.style.left = `${Math.random() * 100}vw`;
+                el.style.fontSize = `${14 + Math.random() * 14}px`;
+                el.style.setProperty('--drift', `${(Math.random() - 0.5) * 140}px`);
+                el.style.animationDuration = `${2.2 + Math.random() * 2.2}s`;
+                el.style.animationDelay = `${Math.random() * 0.6}s`;
+                document.body.appendChild(el);
+
+                setTimeout(() => el.remove(), 5000);
+            }
+        }
+
+        document.getElementById('send-blessings-btn').addEventListener('click', () => {
+            triggerBlessingShower();
+            showToast(translations[currentLang].blessingToast);
+        });
+
+        /* ---------------------------------------------------------
+           7. AMBIENT FLOATING GOLD PARTICLES & SCROLL REVEAL
+           --------------------------------------------------------- */
+        function initAmbientParticles() {
+            const container = document.getElementById('ambient-particles');
+            for (let i = 0; i < 14; i++) {
+                const dot = document.createElement('span');
+                dot.className = 'ambient-particle rounded-full';
+                const size = 3 + Math.random() * 4;
+                dot.style.width = `${size}px`;
+                dot.style.height = `${size}px`;
+                dot.style.left = `${Math.random() * 100}vw`;
+                dot.style.background = i % 3 === 0 ? '#F3D98B' : 'rgba(212, 175, 55, 0.75)';
+                dot.style.boxShadow = '0 0 8px rgba(243, 217, 139, 0.8)';
+                dot.style.animationDuration = `${9 + Math.random() * 10}s`;
+                dot.style.animationDelay = `${Math.random() * 8}s`;
+                container.appendChild(dot);
+            }
+        }
+
+        function initScrollReveal() {
+            const observer = new IntersectionObserver(
+                (entries) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                },
+                { threshold: 0.12 }
+            );
+
+            document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            initAmbientParticles();
+            initScrollReveal();
+        });
+    </script>
+</body>
+
+</html>
