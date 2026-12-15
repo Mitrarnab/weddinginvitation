@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tanmaypoulomiweddinginvitation.vercel.app/sitemap.xml
