@@ -467,6 +467,19 @@
         <span id="music-label" class="text-xs font-display tracking-wider uppercase">Play</span>
     </button>
 
+    <!-- Bottom-Left Share Button -->
+    <button id="share-invitation-btn" type="button" aria-label="Share the wedding invitation"
+        class="fixed bottom-5 left-4 z-40 flex items-center gap-2 rounded-full border border-antiqueGold/70 bg-[#4A070A]/90 px-4 py-2.5 text-lightGold shadow-[0_8px_24px_rgba(0,0,0,0.5)] backdrop-blur-md transition-all duration-200 active:scale-95 hover:border-lightGold focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold focus-visible:ring-offset-2 focus-visible:ring-offset-[#4A070A]">
+        <svg aria-hidden="true" focusable="false" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path>
+        </svg>
+        <span data-i18n="shareLabel" class="text-xs font-display tracking-wider uppercase">Share</span>
+    </button>
+
     <!-- Toast Notification (for Blessings / Calendar) -->
     <div id="toast-box" role="status" aria-live="polite" aria-atomic="true"
         class="pointer-events-none fixed bottom-20 left-1/2 z-50 w-[90%] max-w-[380px] -translate-x-1/2 translate-y-4 rounded-2xl border border-antiqueGold/70 bg-[#4A070A]/95 px-5 py-3.5 text-center text-ivory opacity-0 shadow-2xl backdrop-blur-md transition-all duration-400">
@@ -563,7 +576,7 @@
                             <!-- Bride -->
                             <div class="mt-2">
                                 <h2 data-i18n="brideName"
-                                    class="bn-title font-display text-3xl sm:text-4xl font-bold gold-gradient-text tracking-wide leading-">
+                                    class="bn-title font-display text-3xl sm:text-4xl font-bold gold-gradient-text tracking-wide leading-[40px] sm:leading-[50px]">
                                     Poulomi Pakhira
                                 </h2>
                                 <p data-i18n="brideParents"
@@ -742,7 +755,7 @@
                                 <line x1="8" y1="2" x2="8" y2="6" />
                                 <line x1="3" y1="10" x2="21" y2="10" />
                             </svg>
-                            <span data-i18n="saveTheDate">Save the Date (.ics)</span>
+                            <span data-i18n="saveTheDate">Save the Date</span>
                         </button>
                     </div>
                 </div>
@@ -915,7 +928,7 @@
 
                     <!-- Closing Line -->
                     <p data-i18n="closingLine"
-                        class="bn-title font-serif italic text-2xl sm:text-3xl font-semibold gold-gradient-text tracking-wide">
+                        class="bn-title font-serif italic text-2xl sm:text-3xl font-semibold gold-gradient-text tracking-wide leading-[40px] sm:leading-[50px]">
                         With love, the Dutta families
                     </p>
                 </div>
@@ -928,7 +941,7 @@
                 <a href="https://www.facebook.com/iaMitrArnab/" target="_blank" rel="author noopener noreferrer"
                     aria-label="Created by Arnab Mitra"
                     class="font-semibold text-lightGold underline-0 decoration-antiqueGold/60 underline-offset-4 transition-colors hover:text-ivory">
-                    Arnab Mitra
+                    Arnab
                 </a>
             </p>
 
@@ -986,7 +999,14 @@
                 sendBlessingsBtn: 'Send Blessings',
                 closingLine: 'With love, the Dutta families',
                 blessingToast: 'Thank you for showering Tanmay & Poulomi with your love and blessings! 🌼✨',
-                calendarToast: 'Reception event saved to your calendar! 📅',
+                calendarShareTitle: 'Tanmay and Poulomi wedding reception',
+                calendarShareText: 'Add the wedding reception to your calendar.',
+                calendarToast: 'Calendar file downloaded. Open it to add the event.',
+                shareLabel: 'Share',
+                shareAriaLabel: 'Share the wedding invitation',
+                shareCopiedToast: 'Invitation link copied to clipboard.',
+                shareCopyPrompt: 'Copy this link to share the invitation:',
+                shareErrorToast: 'Could not share the invitation link. Please try again.',
                 playLabel: 'Play',
                 pauseLabel: 'Pause',
             },
@@ -1031,7 +1051,14 @@
                 sendBlessingsBtn: 'আশীর্বাদ জানান',
                 closingLine: 'বিনীত, দত্ত পরিবারবর্গ',
                 blessingToast: 'তন্ময় ও পৌলমীকে আপনার আন্তরিক আশীর্বাদ ও ভালোবাসা জানানোর জন্য অসংখ্য ধন্যবাদ! 🌼✨',
-                calendarToast: 'প্রীতিভোজের তারিখটি ক্যালেন্ডারে সেভ হয়েছে! 📅',
+                calendarShareTitle: 'তন্ময় ও পৌলমীর প্রীতিভোজ',
+                calendarShareText: 'প্রীতিভোজের তারিখটি ক্যালেন্ডারে যোগ করুন।',
+                calendarToast: 'ক্যালেন্ডার ফাইল ডাউনলোড হয়েছে। ইভেন্টটি যোগ করতে ফাইলটি খুলুন।',
+                shareLabel: 'শেয়ার',
+                shareAriaLabel: 'তন্ময় ও পৌলমীর বিবাহের নিমন্ত্রণ শেয়ার করুন',
+                shareCopiedToast: 'নিমন্ত্রণের লিংক কপি হয়েছে।',
+                shareCopyPrompt: 'নিমন্ত্রণটি শেয়ার করতে এই লিংকটি কপি করুন:',
+                shareErrorToast: 'নিমন্ত্রণের লিংক শেয়ার করা যায়নি। আবার চেষ্টা করুন।',
                 playLabel: 'চালু করুন',
                 pauseLabel: 'বিরতি',
             },
@@ -1055,6 +1082,7 @@
             // Update toggle pill styles
             const enBtn = document.getElementById('btn-lang-en');
             const bnBtn = document.getElementById('btn-lang-bn');
+            document.getElementById('share-invitation-btn').setAttribute('aria-label', translations[lang].shareAriaLabel);
             enBtn.setAttribute('aria-pressed', String(lang === 'en'));
             bnBtn.setAttribute('aria-pressed', String(lang === 'bn'));
             if (lang === 'en') {
@@ -1070,6 +1098,37 @@
 
         document.getElementById('btn-lang-en').addEventListener('click', () => setLanguage('en'));
         document.getElementById('btn-lang-bn').addEventListener('click', () => setLanguage('bn'));
+
+        async function shareInvitation() {
+            const canonicalLink = document.querySelector('link[rel="canonical"]');
+            const shareUrl = canonicalLink ? canonicalLink.href : window.location.href;
+            const shareData = { title: document.title, url: shareUrl };
+
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                    return;
+                } catch (error) {
+                    if (error.name === 'AbortError') return;
+                    console.error('Native sharing failed; trying to copy the invitation link.', error);
+                }
+            }
+
+            if (navigator.clipboard && window.isSecureContext) {
+                try {
+                    await navigator.clipboard.writeText(shareUrl);
+                    showToast(translations[currentLang].shareCopiedToast);
+                    return;
+                } catch (error) {
+                    console.error('Could not copy the invitation link to the clipboard.', error);
+                }
+            }
+
+            const copiedUrl = window.prompt(translations[currentLang].shareCopyPrompt, shareUrl);
+            if (copiedUrl === null) showToast(translations[currentLang].shareErrorToast);
+        }
+
+        document.getElementById('share-invitation-btn').addEventListener('click', shareInvitation);
 
         /* ---------------------------------------------------------
            2. YOUTUBE IFRAME API BACKGROUND MUSIC (WITH FADE-IN)
@@ -1090,14 +1149,14 @@
                 ytPlayer = new YT.Player('yt-player', {
                     height: '1',
                     width: '1',
-                    videoId: 'tb8gf_5Sugw',
+                    videoId: 'u2XOyXN1Ppo', //tb8gf_5Sugw
                     playerVars: {
                         autoplay: 0,
                         controls: 0,
                         disablekb: 1,
                         fs: 0,
                         loop: 1,
-                        playlist: 'tb8gf_5Sugw',
+                        playlist: 'u2XOyXN1Ppo', //tb8gf_5Sugw
                         playsinline: 1,
                         rel: 0,
                         modestbranding: 1,
@@ -1235,7 +1294,7 @@
         /* ---------------------------------------------------------
            5. SAVE THE DATE (.ICS CALENDAR DOWNLOAD)
            --------------------------------------------------------- */
-        document.getElementById('save-date-btn').addEventListener('click', () => {
+        document.getElementById('save-date-btn').addEventListener('click', async () => {
             const icsContent = [
                 'BEGIN:VCALENDAR',
                 'VERSION:2.0',
@@ -1250,15 +1309,33 @@
                 'END:VCALENDAR',
             ].join('\r\n');
 
+            const fileName = 'Tanmay-Poulomi-Reception.ics';
+            if (typeof File !== 'undefined' && navigator.share && navigator.canShare) {
+                const calendarFile = new File([icsContent], fileName, { type: 'text/calendar' });
+                try {
+                    if (navigator.canShare({ files: [calendarFile] })) {
+                        await navigator.share({
+                            files: [calendarFile],
+                            title: translations[currentLang].calendarShareTitle,
+                            text: translations[currentLang].calendarShareText,
+                        });
+                        return;
+                    }
+                } catch (error) {
+                    if (error.name === 'AbortError') return;
+                    console.error('Could not share the calendar file; downloading it instead.', error);
+                }
+            }
+
             const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.download = 'Tanmay-Poulomi-Reception.ics';
+            link.download = fileName;
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
-            URL.revokeObjectURL(url);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
 
             showToast(translations[currentLang].calendarToast);
         });
