@@ -14,19 +14,26 @@
 
     <title>Tanmay Dutta &amp; Poulomi Pakhira | Wedding Invitation 2027</title>
 
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Tanmay &amp; Poulomi Wedding Invitation" />
-    <meta property="og:title" content="Tanmay Dutta &amp; Poulomi Pakhira | Wedding Invitation 2027" />
-    <meta property="og:description"
-        content="Join Tanmay Dutta and Poulomi Pakhira for their Bengali wedding on January 26, 2027, and reception on January 27 in Chanchai, West Bengal." />
-    <meta property="og:url" content="https://tanmaypoulomiweddinginvitation.vercel.app/" />
-    <meta property="og:locale" content="en_IN" />
-    <meta property="og:locale:alternate" content="bn_IN" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Tanmay Dutta &amp; Poulomi Pakhira | Wedding Invitation 2027" />
-    <meta name="twitter:description"
-        content="Join Tanmay Dutta and Poulomi Pakhira for their Bengali wedding on January 26, 2027, and reception on January 27 in Chanchai, West Bengal." />
 
+    <!-- Open Graph: WhatsApp, Facebook Messenger -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Tanmay & Poulomi | Wedding Invitation">
+    <meta property="og:description" content="A beautiful celebration of love, togetherness and new beginnings.">
+    <meta property="og:url" content="https://tanmaypoulomiweddinginvitation.vercel.app/">
+    <meta property="og:site_name" content="Tanmay & Poulomi Wedding Invitation">
+
+    <meta property="og:image" content="https://tanmaypoulomiweddinginvitation.vercel.app/tanmoy-poulomi.png">
+    <meta property="og:image:secure_url" content="https://tanmaypoulomiweddinginvitation.vercel.app/tanmoy-poulomi.png">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Tanmay and Poulomi Wedding Invitation">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tanmay & Poulomi | Wedding Invitation">
+    <meta name="twitter:description" content="A beautiful celebration of love and togetherness.">
+    <meta name="twitter:image" content="https://tanmaypoulomiweddinginvitation.vercel.app/tanmoy-poulomi.png">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -185,7 +192,7 @@
 
         .hero-bg-zoom {
             animation: kenBurnsSlow 24s ease-in-out infinite;
-            filter: blur(3.5px) saturate(1.1);
+            filter: blur(1.5px) saturate(0.7) brightness(0.4) opacity(0.5);
         }
 
         /* Opening Cover transition */
@@ -443,7 +450,7 @@
        ========================================================= -->
     <!-- Top-Right Language Toggle Pill -->
     <div class="fixed top-4 right-4 z-40">
-        <div role="group" aria-label="Choose invitation language"
+        <div role="group" data-i18n-aria-label="languageGroupLabel" aria-label="Choose invitation language"
             class="flex items-center rounded-full border border-antiqueGold/60 bg-[#4A070A]/90 p-1 shadow-lg backdrop-blur-md">
             <button id="btn-lang-en" type="button" aria-label="English" aria-pressed="true"
                 class="rounded-full px-3 py-1 text-xs font-display font-semibold tracking-wider transition-all duration-200 bg-antiqueGold text-[#4A070A]">
@@ -457,7 +464,8 @@
     </div>
 
     <!-- Bottom-Right Floating Music Play/Pause Button -->
-    <button id="music-toggle-btn" type="button" aria-label="Toggle background music" aria-pressed="false"
+    <button id="music-toggle-btn" type="button" data-i18n-aria-label="musicPlayAriaLabel"
+        aria-label="Play background music" aria-pressed="false"
         class="fixed bottom-5 right-4 z-40 flex items-center gap-2.5 rounded-full border border-antiqueGold/70 bg-[#4A070A]/90 px-4 py-2.5 text-lightGold shadow-[0_8px_24px_rgba(0,0,0,0.5)] backdrop-blur-md transition-all duration-200 active:scale-95 hover:border-lightGold">
         <div id="sound-bars" aria-hidden="true" class="flex items-end gap-[3px] h-4 w-4 justify-center">
             <span class="sound-bar"></span>
@@ -468,7 +476,8 @@
     </button>
 
     <!-- Bottom-Left Share Button -->
-    <button id="share-invitation-btn" type="button" aria-label="Share the wedding invitation"
+    <button id="share-invitation-btn" type="button" data-i18n-aria-label="shareAriaLabel"
+        aria-label="Share the wedding invitation"
         class="fixed bottom-5 left-4 z-40 flex items-center gap-2 rounded-full border border-antiqueGold/70 bg-[#4A070A]/90 px-4 py-2.5 text-lightGold shadow-[0_8px_24px_rgba(0,0,0,0.5)] backdrop-blur-md transition-all duration-200 active:scale-95 hover:border-lightGold focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold focus-visible:ring-offset-2 focus-visible:ring-offset-[#4A070A]">
         <svg aria-hidden="true" focusable="false" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -496,8 +505,8 @@
             <!-- =======================================================
          SECTION 1: HERO SECTION WITH THIN GOLD ARCH FRAME
          ======================================================= -->
-            <section aria-label="Wedding invitation and countdown"
-                class="relative px-5 pt-14 pb-10 text-center md:px-8 xl:px-12 lg:grid lg:grid-cols-2 lg:items-center lg:gap-x-10">
+            <section data-i18n-aria-label="heroSectionAriaLabel" aria-label="Wedding invitation and countdown"
+                class="relative px-5 pt-14 pb-10 text-center md:px-8 xl:px-12 lg:grid lg:grid-cols-2 lg:items-center pb-2 lg:gap-x-10">
                 <!-- Top Decorative Bengali Swastik / Lotus Divider -->
                 <div class="flex items-center justify-center gap-3 mb-5 opacity-85 lg:col-span-2">
                     <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-lightGold"></span>
@@ -515,8 +524,7 @@
                         class="gold-arch-inner relative min-h-[540px] flex flex-col items-center justify-center px-6 py-12">
 
                         <!-- Photo #1: Soft, Blurred, Slowly Zooming Background -->
-                        <img src="hindu-wedding-knot-tied-man-woman-dress-young-couples-tie-knot-mass-wedding-109499907.webp"
-                            alt="Bengali Wedding Gatchhora Knot"
+                        <img src="pic.avif" alt="Bengali topor"
                             onerror="this.onerror=null;this.src='https://placehold.co/600x900/5C0A0E/D4AF37?text=Shubho+Bibaho';"
                             class="hero-bg-zoom absolute inset-0 h-full w-full object-cover object-center" />
 
@@ -596,28 +604,32 @@
                                 <span class="h-1.5 w-1.5 rounded-full bg-lightGold"></span>
                             </div>
 
-                            <div class="mx-auto flex flex-col items-center gap-2 mt-4">
+                            <a href="#countarea" data-i18n-aria-label="scrollCountdownAriaLabel"
+                                aria-label="Scroll to the reception countdown"
+                                class="mx-auto flex flex-col items-center gap-2 mt-4">
                                 <span data-i18n="scrollDown"
-                                    class="text-xs font-semibold tracking-[3px] text-[#D4AF37] animate-pulse">
+                                    class="text-xs font-semibold tracking-[1px] text-[#D4AF37] animate-pulse">
                                     SCROLL DOWN
                                 </span>
 
-                                <svg class="h-6 w-6 text-[#D4AF37] animate-bounce" fill="none" stroke="currentColor"
-                                    stroke-width="2" viewBox="0 0 24 24">
+                                <svg aria-hidden="true" focusable="false" class="h-6 w-6 text-[#D4AF37] animate-bounce"
+                                    fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
                                 </svg>
-                            </div>
+                            </a>
                         </div>
                     </div>
                 </div>
 
                 <!-- Live Countdown Timer to Reception (27 Jan 2027, 6:00 PM IST) -->
-                <div class="lg:col-span-2 mx-auto mt-8 reveal lg:mt-0 lg:w-full lg:max-w-[360px] lg:justify-self-start">
-                    <p data-i18n="countdownTitle"
+                <div id="countarea"
+                    class="lg:col-span-2 mx-auto mt-8 reveal lg:mt-0 lg:w-full lg:max-w-[360px] lg:justify-self-start">
+                    <p id="countdown-title" data-i18n="countdownTitle"
                         class="text-xs font-display tracking-[0.2em] uppercase text-lightGold/90 mb-3">
                         Counting Down to the Reception
                     </p>
-                    <div class="grid grid-cols-4 gap-2.5 max-w-[360px] mx-auto">
+                    <div role="group" aria-labelledby="countdown-title"
+                        class="grid grid-cols-4 gap-2.5 max-w-[360px] mx-auto">
                         <div class="royal-card rounded-2xl py-3 px-1">
                             <div id="cd-days" class="font-display text-2xl font-bold text-lightGold leading-none">00
                             </div>
@@ -759,14 +771,28 @@
                         </button>
                     </div>
                 </div>
+
+                <a href="#ritualsTag" data-i18n-aria-label="scrollRitualsAriaLabel"
+                    aria-label="Scroll to the wedding functions" class="mx-auto flex flex-col items-center gap-2 mt-4">
+                    <span data-i18n="scrollDown"
+                        class="text-xs font-semibold tracking-[1px] text-[#D4AF37] animate-pulse">
+                        SCROLL DOWN
+                    </span>
+
+                    <svg aria-hidden="true" focusable="false" class="h-6 w-6 text-[#D4AF37] animate-bounce" fill="none"
+                        stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </a>
             </section>
 
             <!-- =======================================================
          SECTION 3: FUNCTIONS & DRESS CODE
          ======================================================= -->
             <section aria-labelledby="functions-heading" class="px-5 py-6 reveal md:px-8 xl:px-12">
+
                 <div class="text-center mb-5">
-                    <p data-i18n="ritualsTag"
+                    <p data-i18n="ritualsTag" id="ritualsTag"
                         class="text-xs font-display tracking-[0.22em] uppercase text-lightGold/80 mb-1">
                         Sacred Rituals
                     </p>
@@ -859,7 +885,7 @@
 
                     <!-- Card 3: Reception -->
                     <div
-                        class="lg:col-span-2 xl:col-span-1 relative overflow-hidden rounded-3xl border border-[#D7B56D]/60 bg-gradient-to-br from-[#5B1237]/95 via-[#7C1D4B]/85 to-[#35102A]/95 p-5 shadow-xl">
+                        class="lg:col-span-2 xl:col-span-1 relative overflow-hidden rounded-3xl border border-[#D7B56D]/60 bg-gradient-to-br from-[#10233F]/95 via-[#17416B]/95 to-[#08172B]/95 p-5 shadow-xl">
                         <div class="flex items-start gap-4">
                             <div
                                 class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#D7B56D]/20 border border-[#D7B56D]/55 text-[#F7DEA0]">
@@ -886,20 +912,22 @@
                         </div>
                         <div
                             class="mt-3 inline-flex items-center gap-3 rounded-full bg-[#D7B56D]/20 border border-[#F7DEA0]/45 px-3.5 py-1 w-full">
-                            <span class="h-2.5 w-2.5 rounded-full bg-[#EABF67] ring-1 ring-[#F7DEA0]"></span>
+                            <span aria-hidden="true"
+                                class="h-2.5 w-2.5 rounded-full bg-[#9CC8F2] ring-1 ring-[#F7DEA0]"></span>
                             <span data-i18n="receptionDress" class="text-xs font-semibold text-[#F7DEA0] tracking-wide">
                                 Dress Code: Festive or Party Wear
                             </span>
                         </div>
                     </div>
                 </div>
+
             </section>
 
             <!-- =======================================================
          SECTION 4: CLOSING & BLESSINGS
          ======================================================= -->
-            <section aria-label="Blessings and closing message"
-                class="px-5 pt-6 pb-16 text-center reveal md:px-8 xl:px-12">
+            <section id="blessingPrompt" data-i18n-aria-label="blessingsSectionAriaLabel"
+                aria-label="Blessings and closing message" class="px-5 pt-6 pb-16 text-center reveal md:px-8 xl:px-12">
                 <div class="royal-card rounded-3xl px-6 py-8">
                     <p data-i18n="blessingPrompt" class="text-ivory/85 text-sm sm:text-base leading-relaxed mb-5">
                         With the blessings of the Almighty and our elders, we warmly invite you and your family to bless
@@ -910,10 +938,10 @@
                     <!-- Interactive Send Blessings Button -->
                     <button id="send-blessings-btn" type="button"
                         class="inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#F3D98B] via-[#D4AF37] to-[#F3D98B] px-7 py-3.5 text-sm font-bold text-[#4A070A] shadow-[0_8px_24px_rgba(212,175,55,0.35)] transition-transform active:scale-95 hover:scale-105">
-                        <span class="text-base">🌼</span>
+                        <span aria-hidden="true" class="text-base">&#127804;</span>
                         <span data-i18n="sendBlessingsBtn"
                             class="font-display tracking-wider uppercase text-xs sm:text-sm">Send Blessings</span>
-                        <span class="text-base">✨</span>
+                        <span aria-hidden="true" class="text-base">&#127800;</span>
                     </button>
 
                     <!-- Decorative Divider -->
@@ -935,16 +963,87 @@
             </section>
         </main>
 
-        <footer class="border-t border-antiqueGold/30 px-5 py-5 text-center">
-            <p class="text-sm text-lightGold/75">
-                Created by
-                <a href="https://www.facebook.com/iaMitrArnab/" target="_blank" rel="author noopener noreferrer"
-                    aria-label="Created by Arnab Mitra"
-                    class="font-semibold text-lightGold underline-0 decoration-antiqueGold/60 underline-offset-4 transition-colors hover:text-ivory">
-                    Arnab
-                </a>
-            </p>
+        <footer
+            class="border-t border-antiqueGold/30 bg-gradient-to-b from-[#4A070A]/30 to-[#2B0406]/70 px-5 py-10 text-center md:py-12">
+            <div class="mx-auto max-w-xl">
+                <div aria-hidden="true" class="mb-3 flex items-center justify-center gap-3 text-lightGold/70">
+                    <span class="h-px w-12 bg-gradient-to-r from-transparent to-lightGold/70"></span>
+                    <svg focusable="false" class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.5 14.4 9.6 21.5 12l-7.1 2.4L12 21.5l-2.4-7.1L2.5 12l7.1-2.4L12 2.5Z" />
+                    </svg>
+                    <span class="h-px w-12 bg-gradient-to-l from-transparent to-lightGold/70"></span>
+                </div>
+                <h2 data-i18n="footerHeading"
+                    class="font-display text-2xl font-semibold gold-gradient-text sm:text-3xl leading-[40px] sm:leading-[50px]">
+                    Made with Love
+                </h2>
+                <p data-i18n="footerTagline" class="mt-2 text-sm leading-relaxed text-ivory/75 sm:text-base">
+                    A little digital magic for a beautiful beginning.
+                </p>
 
+                <div class="my-6 h-px bg-gradient-to-r from-transparent via-antiqueGold/50 to-transparent"></div>
+
+                <p class="text-sm text-lightGold/90">
+                    <span data-i18n="footerCraftedBy" class="font-semibold">Crafted by</span>
+                    <a href="https://www.facebook.com/iaMitrArnab/" target="_blank" rel="author noopener noreferrer"
+                        data-i18n-aria-label="creatorLinkAriaLabel" aria-label="Created by Arnab Mitra"
+                        class="font-semibold text-lightGold underline-0 underline-offset-4 transition-colors hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold">
+                        <span data-i18n="creatorName">Arnab </span>
+                    </a>
+                </p>
+                <p data-i18n="footerRole" class="mt-1 text-xs tracking-wide text-ivory/60 sm:text-sm">
+                    Web Designer &amp; Developer
+                </p>
+                <div role="group" data-i18n-aria-label="socialLinksGroupLabel"
+                    aria-label="Connect with Arnab on social media"
+                    class="social mt-4 flex items-center justify-center gap-3">
+                    <a href="https://www.facebook.com/iaMitrArnab/" target="_blank" rel="noopener noreferrer"
+                        data-i18n-aria-label="socialFacebookAriaLabel" aria-label="Arnab Mitra on Facebook"
+                        class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-antiqueGold/45 bg-[#4A070A]/70 text-lightGold shadow-md transition duration-200 hover:-translate-y-0.5 hover:border-lightGold hover:bg-antiqueGold/15 hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold">
+                        <svg aria-hidden="true" focusable="false" class="h-5 w-5" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path
+                                d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.7-4.5 4.7V10H6.7v3h2.9v8h3.9Z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/iamitrarnab/" target="_blank" rel="noopener noreferrer"
+                        data-i18n-aria-label="socialInstagramAriaLabel" aria-label="Arnab Mitra on Instagram"
+                        class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-antiqueGold/45 bg-[#4A070A]/70 text-lightGold shadow-md transition duration-200 hover:-translate-y-0.5 hover:border-lightGold hover:bg-antiqueGold/15 hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold">
+                        <svg aria-hidden="true" focusable="false" class="h-5 w-5" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.8">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                        </svg>
+                    </a>
+                    <a href="https://github.com/Mitrarnab" target="_blank" rel="noopener noreferrer"
+                        data-i18n-aria-label="socialGithubAriaLabel" aria-label="Arnab Mitra on GitHub"
+                        class="inline-flex h-11 w-11 items-center justify-center rounded-full border border-antiqueGold/45 bg-[#4A070A]/70 text-lightGold shadow-md transition duration-200 hover:-translate-y-0.5 hover:border-lightGold hover:bg-antiqueGold/15 hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold">
+                        <svg aria-hidden="true" focusable="false" class="h-5 w-5" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.58 2 12.26c0 4.54 2.87 8.39 6.84 9.75.5.1.68-.22.68-.49v-1.7c-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1.01.07 1.54 1.06 1.54 1.06.89 1.57 2.34 1.12 2.91.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.72 0 0 .84-.28 2.75 1.05a9.21 9.21 0 0 1 5 0c1.9-1.33 2.74-1.05 2.74-1.05.55 1.42.2 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9v2.83c0 .27.18.6.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+                        </svg>
+                    </a>
+                </div>
+                <p data-i18n="footerEnjoyed" class="mt-6 text-sm text-ivory/80">
+                    Enjoyed this invitation?
+                </p>
+                <a href="https://github.com/Mitrarnab/weddinginvitation" target="_blank" rel="noopener noreferrer"
+                    data-i18n-aria-label="footerStarAriaLabel"
+                    aria-label="Star the wedding invitation project on GitHub"
+                    class="mt-3 inline-flex items-center justify-center gap-2 rounded-full border border-antiqueGold/60 bg-gradient-to-r from-[#F3D98B] via-[#D4AF37] to-[#B8860B] px-6 py-3 text-sm font-bold text-[#4A070A] shadow-lg transition-transform hover:scale-105 hover:brightness-105 focus:outline-none focus-visible:ring-2 focus-visible:ring-lightGold focus-visible:ring-offset-2 focus-visible:ring-offset-[#4A070A] active:scale-95">
+                    <span aria-hidden="true" class="drop-shadow-xl">&starf;</span>
+                    <span data-i18n="footerStarProject">Give the project a star</span>
+                </a>
+
+                <p class="mt-8 text-xs text-lightGold/60">
+                    © <time datetime="2026">
+                        <span data-i18n="footerBrand">2026</span>.
+                    </time>
+                    <span data-i18n="footerCopyright">Made with creativity.</span>
+                </p>
+            </div>
         </footer>
 
     </div>
@@ -968,6 +1067,9 @@
                 brideParents: 'Daughter of Mahadeb Pakhira & Kakali Pakhira',
                 heroDateShort: '26 & 27 Jan 2027',
                 scrollDown: 'SCROLL DOWN',
+                scrollCountdownAriaLabel: 'Scroll to the reception countdown',
+                scrollRitualsAriaLabel: 'Scroll to the wedding functions',
+                heroSectionAriaLabel: 'Wedding invitation and countdown',
                 countdownTitle: 'Counting Down to the Reception',
                 days: 'Days',
                 hours: 'Hours',
@@ -983,7 +1085,7 @@
                 venueLabel: 'Venue',
                 venueAddress: 'Own House, Chanchai, West Bengal, 713151',
                 openMaps: 'Open in Google Maps',
-                saveTheDate: 'Save the Date (.ics)',
+                saveTheDate: 'Save the Date',
                 ritualsTag: 'Sacred Rituals',
                 functionsHeading: 'Functions & Dress Code',
                 haldiTitle: 'Haldi',
@@ -1003,7 +1105,27 @@
                 calendarShareText: 'Add the wedding reception to your calendar.',
                 calendarToast: 'Calendar file downloaded. Open it to add the event.',
                 shareLabel: 'Share',
+                shareLoadingLabel: 'Sharing...',
                 shareAriaLabel: 'Share the wedding invitation',
+                languageGroupLabel: 'Choose invitation language',
+                musicPlayAriaLabel: 'Play background music',
+                musicPauseAriaLabel: 'Pause background music',
+                blessingsSectionAriaLabel: 'Blessings and closing message',
+                creatorLinkAriaLabel: 'Created by Arnab Mitra',
+                socialLinksGroupLabel: 'Connect with Arnab on social media',
+                socialFacebookAriaLabel: 'Arnab Mitra on Facebook',
+                socialInstagramAriaLabel: 'Arnab Mitra on Instagram',
+                socialGithubAriaLabel: 'Arnab Mitra on GitHub',
+                creatorName: 'Arnab ',
+                footerHeading: 'Made with Love',
+                footerTagline: 'A little digital magic for a beautiful beginning.',
+                footerCraftedBy: 'Crafted by',
+                footerRole: 'Web Designer & Developer',
+                footerEnjoyed: 'Enjoyed this invitation?',
+                footerStarProject: 'Give the project a star',
+                footerStarAriaLabel: 'Star the wedding invitation project on GitHub',
+                footerBrand: '2026',
+                footerCopyright: 'Made with creativity.',
                 shareCopiedToast: 'Invitation link copied to clipboard.',
                 shareCopyPrompt: 'Copy this link to share the invitation:',
                 shareErrorToast: 'Could not share the invitation link. Please try again.',
@@ -1020,6 +1142,9 @@
                 brideParents: 'পিতা: মহাদেব পাখীরা ও মাতা: কাকলি পাখীরা',
                 heroDateShort: '২৬ ও ২৭শে জানুয়ারি, ২০২৭',
                 scrollDown: 'নিচে দেখুন',
+                scrollCountdownAriaLabel: 'প্রীতিভোজের কাউন্টডাউনে যান',
+                scrollRitualsAriaLabel: 'বিবাহের অনুষ্ঠানগুলিতে যান',
+                heroSectionAriaLabel: 'বিবাহের নিমন্ত্রণ ও কাউন্টডাউন',
                 countdownTitle: 'প্রীতিভোজের আর বাকি',
                 days: 'দিন',
                 hours: 'ঘণ্টা',
@@ -1035,7 +1160,7 @@
                 venueLabel: 'স্থান',
                 venueAddress: 'নিজ বাসভবন, চাঁচাই, পশ্চিমবঙ্গ - ৭১৩১৫১',
                 openMaps: 'গুগল ম্যাপে দেখুন',
-                saveTheDate: 'ক্যালেন্ডারে সেভ করুন (.ics)',
+                saveTheDate: 'ক্যালেন্ডারে সেভ করুন',
                 ritualsTag: 'মাঙ্গলিক অনুষ্ঠান',
                 functionsHeading: 'অনুষ্ঠান ও পোশাক',
                 haldiTitle: 'গায়ে হলুদ',
@@ -1055,7 +1180,27 @@
                 calendarShareText: 'প্রীতিভোজের তারিখটি ক্যালেন্ডারে যোগ করুন।',
                 calendarToast: 'ক্যালেন্ডার ফাইল ডাউনলোড হয়েছে। ইভেন্টটি যোগ করতে ফাইলটি খুলুন।',
                 shareLabel: 'শেয়ার',
+                shareLoadingLabel: 'শেয়ার করা হচ্ছে...',
                 shareAriaLabel: 'তন্ময় ও পৌলমীর বিবাহের নিমন্ত্রণ শেয়ার করুন',
+                languageGroupLabel: 'নিমন্ত্রণপত্রের ভাষা নির্বাচন করুন',
+                musicPlayAriaLabel: 'পটভূমির সঙ্গীত চালু করুন',
+                musicPauseAriaLabel: 'পটভূমির সঙ্গীত থামান',
+                blessingsSectionAriaLabel: 'আশীর্বাদ ও সমাপ্তি বার্তা',
+                creatorLinkAriaLabel: 'নির্মাতা: অর্ণব মিত্র',
+                socialLinksGroupLabel: 'সামাজিক মাধ্যমে অর্ণব মিত্রের সঙ্গে যোগাযোগ করুন',
+                socialFacebookAriaLabel: 'ফেসবুকে অর্ণব মিত্র',
+                socialInstagramAriaLabel: 'ইনস্টাগ্রামে অর্ণব মিত্র',
+                socialGithubAriaLabel: 'গিটহাবে অর্ণব মিত্র',
+                creatorName: 'অর্ণব',
+                footerHeading: 'ভালোবাসা দিয়ে তৈরি',
+                footerTagline: 'একটি সুন্দর শুরুর জন্য সামান্য ডিজিটাল জাদু।',
+                footerCraftedBy: 'নির্মাণ করেছেন',
+                footerRole: 'ওয়েব ডিজাইনার ও ডেভেলপার',
+                footerEnjoyed: 'এই নিমন্ত্রণটি ভালো লেগেছে?',
+                footerStarProject: 'প্রজেক্টটিকে ষ্টার দিয়ে উৎসাহিত করুন',
+                footerStarAriaLabel: 'গিটহাবে বিবাহের নিমন্ত্রণ প্রকল্পটিকে স্টার দিন',
+                footerBrand: '২০২৬',
+                footerCopyright: 'সৃজনশীলতার ছোঁয়ায় তৈরি।',
                 shareCopiedToast: 'নিমন্ত্রণের লিংক কপি হয়েছে।',
                 shareCopyPrompt: 'নিমন্ত্রণটি শেয়ার করতে এই লিংকটি কপি করুন:',
                 shareErrorToast: 'নিমন্ত্রণের লিংক শেয়ার করা যায়নি। আবার চেষ্টা করুন।',
@@ -1078,11 +1223,16 @@
                     el.textContent = translations[lang][key];
                 }
             });
+            document.querySelectorAll('[data-i18n-aria-label]').forEach((el) => {
+                const key = el.getAttribute('data-i18n-aria-label');
+                if (translations[lang][key]) {
+                    el.setAttribute('aria-label', translations[lang][key]);
+                }
+            });
 
             // Update toggle pill styles
             const enBtn = document.getElementById('btn-lang-en');
             const bnBtn = document.getElementById('btn-lang-bn');
-            document.getElementById('share-invitation-btn').setAttribute('aria-label', translations[lang].shareAriaLabel);
             enBtn.setAttribute('aria-pressed', String(lang === 'en'));
             bnBtn.setAttribute('aria-pressed', String(lang === 'bn'));
             if (lang === 'en') {
@@ -1099,36 +1249,91 @@
         document.getElementById('btn-lang-en').addEventListener('click', () => setLanguage('en'));
         document.getElementById('btn-lang-bn').addEventListener('click', () => setLanguage('bn'));
 
+
         async function shareInvitation() {
+            const shareBtn = document.getElementById('share-invitation-btn');
+
+            if (!shareBtn || shareBtn.dataset.sharing === 'true') return;
+
             const canonicalLink = document.querySelector('link[rel="canonical"]');
-            const shareUrl = canonicalLink ? canonicalLink.href : window.location.href;
-            const shareData = { title: document.title, url: shareUrl };
+            const shareUrl = canonicalLink?.href || window.location.href;
 
-            if (navigator.share) {
-                try {
-                    await navigator.share(shareData);
-                    return;
-                } catch (error) {
-                    if (error.name === 'AbortError') return;
-                    console.error('Native sharing failed; trying to copy the invitation link.', error);
+            const shareData = {
+                title: document.title || 'Wedding Invitation',
+                text: 'You are warmly invited to celebrate this beautiful occasion with us. Open the invitation here:',
+                url: shareUrl
+            };
+
+            const originalContent = shareBtn.innerHTML;
+
+            const setButtonState = (loading = false) => {
+                shareBtn.dataset.sharing = loading ? 'true' : 'false';
+                shareBtn.disabled = loading;
+                shareBtn.setAttribute('aria-busy', String(loading));
+                shareBtn.innerHTML = loading
+                    ? `<span aria-hidden="true" class="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-current border-r-transparent"></span><span role="status" aria-atomic="true" data-i18n="shareLoadingLabel" class="text-xs font-display tracking-wider uppercase">${translations[currentLang].shareLoadingLabel}</span>`
+                    : originalContent;
+            };
+
+            const restoreButton = () => {
+                setButtonState(false);
+            };
+
+            try {
+                setButtonState(true);
+
+                // Native sharing for mobile and supported browsers
+                if (navigator.share) {
+                    try {
+                        await navigator.share(shareData);
+                        return;
+                    } catch (error) {
+                        if (error.name === 'AbortError') return;
+
+                        console.warn('Native sharing unavailable:', error);
+                    }
                 }
-            }
 
-            if (navigator.clipboard && window.isSecureContext) {
-                try {
+                // Clipboard fallback
+                if (navigator.clipboard && window.isSecureContext) {
                     await navigator.clipboard.writeText(shareUrl);
                     showToast(translations[currentLang].shareCopiedToast);
                     return;
-                } catch (error) {
-                    console.error('Could not copy the invitation link to the clipboard.', error);
                 }
-            }
 
-            const copiedUrl = window.prompt(translations[currentLang].shareCopyPrompt, shareUrl);
-            if (copiedUrl === null) showToast(translations[currentLang].shareErrorToast);
+                // Legacy clipboard fallback
+                const textArea = document.createElement('textarea');
+                textArea.value = shareUrl;
+                textArea.style.position = 'fixed';
+                textArea.style.opacity = '0';
+                textArea.style.pointerEvents = 'none';
+
+                document.body.appendChild(textArea);
+                textArea.select();
+
+                const copied = document.execCommand('copy');
+                textArea.remove();
+
+                if (copied) {
+                    showToast(translations[currentLang].shareCopiedToast);
+                } else {
+                    window.prompt(
+                        translations[currentLang].shareCopyPrompt,
+                        shareUrl
+                    );
+                }
+
+            } catch (error) {
+                console.error('Sharing failed:', error);
+                showToast(translations[currentLang].shareErrorToast);
+            } finally {
+                restoreButton();
+            }
         }
 
-        document.getElementById('share-invitation-btn').addEventListener('click', shareInvitation);
+        document
+            .getElementById('share-invitation-btn')
+            ?.addEventListener('click', shareInvitation);
 
         /* ---------------------------------------------------------
            2. YOUTUBE IFRAME API BACKGROUND MUSIC (WITH FADE-IN)
@@ -1242,7 +1447,12 @@
         function updateMusicUI(playing) {
             const bars = document.getElementById('sound-bars');
             const label = document.getElementById('music-label');
-            document.getElementById('music-toggle-btn').setAttribute('aria-pressed', String(playing));
+            const musicButton = document.getElementById('music-toggle-btn');
+            musicButton.setAttribute('aria-pressed', String(playing));
+            musicButton.setAttribute(
+                'aria-label',
+                translations[currentLang][playing ? 'musicPauseAriaLabel' : 'musicPlayAriaLabel'],
+            );
             if (playing) {
                 bars.classList.add('playing');
                 label.textContent = translations[currentLang].pauseLabel;
@@ -1359,8 +1569,9 @@
         }
 
         function triggerBlessingShower() {
-            const symbols = ['🌼', '🌺', '✨', '🌸', '💛'];
-            const count = 34;
+            const symbols = ['🌼', '🌺', '✨', '🌸', '💖', '🌷', '🌹', '❤️', '🤍', "💛", "💙", "💚", "🩵", "🖤", "💜", "🤎", "🧡", "🩶",
+                "🪻", "🌻", "🪷", "💮", "💐", "🔆", "☀️"];
+            const count = 100;
 
             for (let i = 0; i < count; i++) {
                 const el = document.createElement('span');
